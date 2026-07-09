@@ -1,0 +1,329 @@
+{
+  "pbtResults": {
+    "2.5 Write property test for task addition": {
+      "status": "passed",
+      "lastRunTimestamp": 1783588986585
+    },
+    "2.2 Write property test for StorageAdapter": {
+      "status": "passed",
+      "lastRunTimestamp": 1783588994933
+    },
+    "2.7 Write property test for toggle status round-trip": {
+      "status": "passed",
+      "lastRunTimestamp": 1783589002886
+    },
+    "2.6 Write property test for whitespace-only input rejection": {
+      "status": "passed",
+      "lastRunTimestamp": 1783589010501
+    },
+    "2.9 Write property test for task removal": {
+      "status": "passed",
+      "lastRunTimestamp": 1783589439574
+    },
+    "2.8 Write property test for filter consistency": {
+      "status": "passed",
+      "lastRunTimestamp": 1783589442427
+    },
+    "2.10 Write property test for removeAllCompleted": {
+      "status": "passed",
+      "lastRunTimestamp": 1783589452341
+    },
+    "4.4 Write property test for Clear Completed button visibility": {
+      "status": "passed",
+      "lastRunTimestamp": 1783590069218
+    },
+    "5.3 Write property test for Input_Field clearing after add": {
+      "status": "passed",
+      "lastRunTimestamp": 1783590234040
+    }
+  },
+  "executionHistory": {
+    "1. Setup project structure and core data models": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588311703
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588323652
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588750750
+      }
+    ],
+    "2.1 Create StorageAdapter module dengan fungsi load, save, dan clear": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588311981
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588756897
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588908799
+      }
+    ],
+    "2.2 Write property test for StorageAdapter": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312034
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588916282
+      }
+    ],
+    "2.3 Write property test for invalid storage data handling": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312085
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588916985
+      }
+    ],
+    "2.4 Implement TaskStore module dengan fungsi getAll, add, toggleComplete, remove, removeAllCompleted, filter, count": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312122
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588757676
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588909642
+      }
+    ],
+    "2.5 Write property test for task addition": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312166
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588917680
+      }
+    ],
+    "2.6 Write property test for whitespace-only input rejection": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312212
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588918105
+      }
+    ],
+    "2.7 Write property test for toggle status round-trip": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312250
+      },
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588918958
+      }
+    ],
+    "2.8 Write property test for filter consistency": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312287
+      },
+      {
+        "executionId": "92b38b11-0232-4930-b1cc-f89016be1a84",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783589369864
+      },
+      {
+        "executionId": "92b38b11-0232-4930-b1cc-f89016be1a84",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783589470013
+      }
+    ],
+    "2.9 Write property test for task removal": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312328
+      },
+      {
+        "executionId": "92b38b11-0232-4930-b1cc-f89016be1a84",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783589370523
+      },
+      {
+        "executionId": "92b38b11-0232-4930-b1cc-f89016be1a84",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783589468684
+      }
+    ],
+    "2.10 Write property test for removeAllCompleted": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312405
+      },
+      {
+        "executionId": "92b38b11-0232-4930-b1cc-f89016be1a84",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783589371032
+      },
+      {
+        "executionId": "92b38b11-0232-4930-b1cc-f89016be1a84",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783589469243
+      }
+    ],
+    "3. Checkpoint - Ensure core model and storage tests pass": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312452
+      }
+    ],
+    "4.1 Create View module dengan fungsi renderTaskList, renderTaskItem, renderEmptyState, updateTaskCounter": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312487
+      },
+      {
+        "executionId": "92b38b11-0232-4930-b1cc-f89016be1a84",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783589484906
+      }
+    ],
+    "4.2 Implement error display functions: showInputError, clearInputError, showGlobalError, clearGlobalError": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312531
+      },
+      {
+        "executionId": "92b38b11-0232-4930-b1cc-f89016be1a84",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783589486302
+      }
+    ],
+    "4.3 Implement toggleClearCompletedButton visibility logic": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312572
+      },
+      {
+        "executionId": "92b38b11-0232-4930-b1cc-f89016be1a84",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783589488341
+      }
+    ],
+    "4.4 Write property test for Clear Completed button visibility": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312615
+      }
+    ],
+    "4.5 Write unit tests for View rendering": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312650
+      }
+    ],
+    "5.1 Create FilterController module dengan state management untuk active filter": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312698
+      },
+      {
+        "executionId": "92b38b11-0232-4930-b1cc-f89016be1a84",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783589489844
+      }
+    ],
+    "5.2 Implement EventHandlers untuk user interactions": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312743
+      }
+    ],
+    "5.3 Write property test for Input_Field clearing after add": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312781
+      }
+    ],
+    "5.4 Write unit tests for event handlers": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312816
+      }
+    ],
+    "6. Checkpoint - Ensure all event handlers and view tests pass": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312887
+      }
+    ],
+    "7. Implement CSS styling": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312927
+      }
+    ],
+    "8.1 Implement app initialization logic di DOMContentLoaded": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588312983
+      }
+    ],
+    "8.2 Write integration tests untuk end-to-end flows": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588313015
+      }
+    ],
+    "9. Final checkpoint - Ensure all tests pass and app is fully functional": [
+      {
+        "executionId": "c9c30c01-8d87-4868-8661-4ad1270aaa09",
+        "chatSessionId": "sess_1213fbd2-b41a-4ef2-9cac-e5d6fe02e5ca",
+        "timestamp": 1783588313048
+      }
+    ]
+  }
+}

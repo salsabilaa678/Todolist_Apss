@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo List App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Daftar Tugas</h1>
+    </header>
+
+    <!-- Global error banner -->
+    <div id="global-error" class="global-error" role="alert" aria-live="assertive" hidden>
+      <span id="global-error-message"></span>
+      <button id="global-error-close" class="btn-close" aria-label="Tutup pesan kesalahan">&times;</button>
+    </div>
+
+    <main>
+      <!-- Input section -->
+      <section class="input-section" aria-label="Tambah task baru">
+        <div class="input-group">
+          <label for="task-input" class="visually-hidden">Deskripsi task baru</label>
+          <input
+            type="text"
+            id="task-input"
+            class="task-input"
+            placeholder="Tambahkan task baru..."
+            maxlength="200"
+            aria-describedby="input-error input-char-count"
+            aria-required="true"
+          />
+          <button id="add-button" class="btn btn-primary" type="button" aria-label="Tambahkan task">
+            Tambah
+          </button>
+        </div>
+        <div class="input-meta">
+          <span id="input-error" class="input-error" role="alert" aria-live="polite" hidden></span>
+          <span id="input-char-count" class="char-count" aria-live="polite">0 / 200</span>
+        </div>
+      </section>
+
+      <!-- Filter controls -->
+      <section class="filter-section" aria-label="Filter task">
+        <nav class="filter-controls" role="tablist" aria-label="Filter status task">
+          <button
+            id="filter-all"
+            class="filter-btn active"
+            role="tab"
+            aria-selected="true"
+            data-filter="all"
+          >
+            Semua
+          </button>
+          <button
+            id="filter-active"
+            class="filter-btn"
+            role="tab"
+            aria-selected="false"
+            data-filter="active"
+          >
+            Belum Selesai
+          </button>
+          <button
+            id="filter-completed"
+            class="filter-btn"
+            role="tab"
+            aria-selected="false"
+            data-filter="completed"
+          >
+            Selesai
+          </button>
+        </nav>
+
+        <button id="clear-completed-btn" class="btn btn-danger" type="button" hidden>
+          Hapus Selesai
+        </button>
+      </section>
+
+      <!-- Task list -->
+      <section class="task-list-section" aria-label="Daftar task">
+        <ul id="task-list" class="task-list" role="list" aria-live="polite" aria-label="Daftar tugas">
+          <!-- Task items rendered here by JavaScript -->
+        </ul>
+        <div id="empty-state" class="empty-state" hidden>
+          <p id="empty-state-message">Tidak ada task. Tambahkan task baru!</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Delete confirmation dialog -->
+    <dialog id="delete-dialog" class="confirm-dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <h2 id="dialog-title">Konfirmasi Hapus</h2>
+      <p id="dialog-message">Apakah Anda yakin ingin menghapus task ini?</p>
+      <div class="dialog-actions">
+        <button id="confirm-delete-btn" class="btn btn-danger" type="button">Hapus</button>
+        <button id="cancel-delete-btn" class="btn btn-secondary" type="button">Batal</button>
+      </div>
+    </dialog>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
